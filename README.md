@@ -38,7 +38,7 @@
   <tr>
     <td>
       <a href="https://dota2pseudorandom.com/" target="_blank">
-        <img src="https://i.ibb.co/VYh6Q8kG/prd-logo.png" alt="Dota 2 Pseudo Random Logo" width="50" height="50"/>
+        <img src="images/prd-logo.png" alt="Dota 2 Pseudo Random Logo" width="50" height="50"/>
       </a>
     </td>
     <td>
