@@ -18,8 +18,22 @@
   </tr>
 </table>
 
-
 ### What I've Worked On
+
+<table>
+  <tr>
+    <td>
+      <a href="https://www.youtubepackager.com/" target="_blank">
+        <img src="https://raw.githubusercontent.com/adrianistaken/YouTubePackager/main/youtubepackager-logo.png" alt="YouTube Packager Logo" width="50" height="50"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://www.youtubepackager.com/" target="_blank"><strong>YouTube Packager</strong></a><br/>
+      <span>Personal Project | Test your YouTube thumbnails and titles in a realistic feed</span>
+    </td>
+  </tr>
+</table>
+
 <table>
   <tr>
     <td>
@@ -52,7 +66,7 @@
   <tr>
     <td>
       <a href="https://www.wilbergroup.com/" target="_blank">
-        <img src="https://media.licdn.com/dms/image/v2/C4E0BAQFvMTzVCfSDkA/company-logo_200_200/company-logo_200_200/0/1638395847316/wilbergroup_logo?e=2147483647&v=beta&t=d250qoEm4B9IHje9NQH1NQKQ59Fjd0J1Om9XyOW_VAY" alt="Wilber Group Logo" width="50" height="50"/>
+        <img src="https://media.licdn.com/dms/image/v2/C4E0BAQFvMTzVCfSDkA/company-logo_200_200/company-logo_200_200/0/1638395847316/wilbergroup_logo?e=2147483647&amp;v=beta&amp;t=d250qoEm4B9IHje9NQH1NQKQ59Fjd0J1Om9XyOW_VAY" alt="Wilber Group Logo" width="50" height="50"/>
       </a>
     </td>
     <td>
@@ -98,7 +112,7 @@
       </a>
     </td>
     <td>
-      <a href="https://higherlowermusic.com/" target="_blank"><strong>Higher Lower Music</strong><br/></a>
+      <a href="https://higherlowermusic.com/" target="_blank"><strong>Higher Lower Music</strong></a><br/>
       <span>Personal Project | Higher lower game based on music artists</span>
     </td>
   </tr>
