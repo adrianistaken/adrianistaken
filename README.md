@@ -24,7 +24,7 @@
   <tr>
     <td>
       <a href="https://blonodigest.com/" target="_blank">
-        <img src="images/blono-digest-logo.png" alt="BloNo Digest Logo" width="50" height="50"/>
+        <img src="images/blono-digest-logo.png" alt="BloNo Digest Logo" height="50"/>
       </a>
     </td>
     <td>
