@@ -23,6 +23,20 @@
 <table>
   <tr>
     <td>
+      <a href="https://www.storyboardscript.com/" target="_blank">
+        <img src="images/storyboard-script-logo.svg" alt="Storyboard Script Logo" width="50" height="50"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://www.storyboardscript.com/" target="_blank"><strong>Storyboard Script</strong></a><br/>
+      <span>Personal Project | Write, edit, and rearrange video scripts on a visual storyboard</span>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
       <a href="https://www.youtubepackager.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/adrianistaken/YouTubePackager/main/youtubepackager-logo.png" alt="YouTube Packager Logo" width="50" height="50"/>
       </a>
