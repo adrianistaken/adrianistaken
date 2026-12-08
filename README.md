@@ -23,6 +23,20 @@
 <table>
   <tr>
     <td>
+      <a href="https://blonodigest.com/" target="_blank">
+        <img src="images/blono-digest-logo.png" alt="BloNo Digest Logo" width="50" height="50"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://blonodigest.com/" target="_blank"><strong>BloNo Digest</strong></a><br/>
+      <span>Personal Project | Weekly newsletter curating weekend events in Bloomington-Normal</span>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
       <a href="https://www.storyboardscript.com/" target="_blank">
         <img src="images/storyboard-script-logo.svg" alt="Storyboard Script Logo" width="50" height="50"/>
       </a>
