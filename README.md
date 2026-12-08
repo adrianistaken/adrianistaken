@@ -22,7 +22,7 @@
 
 <table>
   <tr>
-    <td>
+    <td width="50" align="center">
       <a href="https://blonodigest.com/" target="_blank">
         <img src="images/blono-digest-logo.png" alt="BloNo Digest Logo" height="50"/>
       </a>
